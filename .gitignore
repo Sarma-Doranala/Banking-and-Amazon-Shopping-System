@@ -1,0 +1,11 @@
+# Build outputs
+*.o
+*.out
+*.exe
+banking_shop
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
